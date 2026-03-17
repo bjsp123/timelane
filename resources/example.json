@@ -1,0 +1,125 @@
+{
+  "timeline": {
+    "name": "Alice, Bob and Fred",
+    "description": "A simple example timeline following three characters around town."
+  },
+
+  "characters": [
+    { "id": "alice", "name": "Alice", "color": "#e63946" },
+    { "id": "bob",   "name": "Bob",   "color": "#457b9d" },
+    { "id": "fred",  "name": "Fred",  "color": "#2a9d8f" }
+  ],
+
+  "locations": [
+    { "id": "the-park", "name": "The Park" },
+    { "id": "cafe",     "name": "Cafe" },
+    { "id": "library",  "name": "Library" },
+    { "id": "garage",   "name": "Garage" }
+  ],
+
+  "chapters": [
+    { "number": 1, "name": "A Day in Town", "realDate": "2024-01-01" }
+  ],
+
+  "issues": [
+    { "number": 1, "chapter": 1, "realDate": "2024-01-01" },
+    { "number": 2, "chapter": 1, "realDate": "2024-01-02" },
+    { "number": 3, "chapter": 1, "realDate": "2024-01-03" },
+    { "number": 4, "chapter": 1, "realDate": "2024-01-04" },
+    { "number": 5, "chapter": 1, "realDate": "2024-01-05" },
+    { "number": 6, "chapter": 1, "realDate": "2024-01-06" },
+    { "number": 7, "chapter": 1, "realDate": "2024-01-07" },
+    { "number": 8, "chapter": 1, "realDate": "2024-01-08" }
+  ],
+
+  "nodes": [
+    {
+      "issue": 1,
+      "location": "the-park",
+      "text": "Alice is found in the park.",
+      "characters": [
+        { "id": "alice", "action": "enter" }
+      ]
+    },
+    {
+      "issue": 2,
+      "location": "the-park",
+      "text": "Bob joins Alice in the park.",
+      "characters": [
+        { "id": "alice", "action": "stay" },
+        { "id": "bob",   "action": "enter" }
+      ]
+    },
+    {
+      "issue": 3,
+      "location": "the-park",
+      "text": "Fred arrives in the park.",
+      "characters": [
+        { "id": "alice", "action": "stay" },
+        { "id": "bob",   "action": "stay" },
+        { "id": "fred",  "action": "enter" }
+      ]
+    },
+    {
+      "issue": 4,
+      "location": "cafe",
+      "text": "Alice goes to get a donut.",
+      "characters": [
+        { "id": "alice", "action": "enter" }
+      ]
+    },
+    {
+      "issue": 5,
+      "location": "library",
+      "text": "Bob goes to the library.",
+      "characters": [
+        { "id": "bob", "action": "enter" }
+      ]
+    },
+    {
+      "issue": 5,
+      "location": "garage",
+      "offset": 1,
+      "text": "Fred goes to get his car fixed.",
+      "characters": [
+        { "id": "fred", "action": "enter" }
+      ]
+    },
+    {
+      "issue": 6,
+      "location": "cafe",
+      "text": "Everyone eats more donuts and Bob leaves.",
+      "characters": [
+        { "id": "alice", "action": "stay" },
+        { "id": "fred",  "action": "enter" },
+        { "id": "bob",   "action": "exit" }
+      ]
+    },
+    {
+      "issue": 7,
+      "location": "the-park",
+      "text": "Alice and Fred return to the park.",
+      "characters": [
+        { "id": "alice", "action": "enter" },
+        { "id": "fred",  "action": "enter" }
+      ]
+    },
+    {
+      "issue": 8,
+      "location": "the-park",
+      "text": "Alice goes home.",
+      "characters": [
+        { "id": "alice", "action": "exit" },
+        { "id": "fred",  "action": "stay" }
+      ]
+    }
+  ],
+
+  "notes": [
+    {
+      "issue": 4,
+      "text": "Alice's donut phase begins.",
+      "endIssue": 7
+    }
+  ]
+}

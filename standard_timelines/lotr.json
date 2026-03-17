@@ -1,0 +1,1547 @@
+{
+  "timeline": {
+    "name": "The Lord of the Rings",
+    "description": "The War of the Ring: from the Shire to the Grey Havens",
+    "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings"
+  },
+  "character_groups": [
+    {
+      "id": "hobbits",
+      "name": "Hobbits",
+      "description": "Frodo, Sam, Merry and Pippin of the Shire"
+    },
+    {
+      "id": "fellowship",
+      "name": "Fellowship (non-Hobbit)",
+      "description": "Gandalf, Aragorn, Legolas, Gimli and Boromir"
+    },
+    {
+      "id": "rohan",
+      "name": "Riders of Rohan",
+      "description": "Theoden, Eowyn and Eomer"
+    },
+    {
+      "id": "gondor",
+      "name": "Men of Gondor",
+      "description": "Faramir and the soldiers of Minas Tirith"
+    },
+    {
+      "id": "elves",
+      "name": "Elves",
+      "description": "Arwen, Elrond and Galadriel"
+    },
+    {
+      "id": "evil",
+      "name": "Forces of Darkness",
+      "description": "Sauron and Saruman"
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "description": "Gollum, Treebeard and independent figures"
+    }
+  ],
+  "characters": [
+    {
+      "id": "frodo",
+      "name": "Frodo",
+      "group": "hobbits",
+      "color": "#7db87a",
+      "description": "Ring-bearer, heir of Bilbo Baggins"
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "group": "hobbits",
+      "color": "#8b7355",
+      "description": "Faithful companion and gardener"
+    },
+    {
+      "id": "merry",
+      "name": "Merry",
+      "group": "hobbits",
+      "color": "#b8860b",
+      "description": "Meriadoc Brandybuck, esquire of Rohan"
+    },
+    {
+      "id": "pippin",
+      "name": "Pippin",
+      "group": "hobbits",
+      "color": "#daa520",
+      "description": "Peregrin Took, Guard of the Citadel"
+    },
+    {
+      "id": "gandalf",
+      "name": "Gandalf",
+      "group": "fellowship",
+      "color": "#9e9e9e",
+      "description": "Mithrandir, the Grey Pilgrim, later the White"
+    },
+    {
+      "id": "aragorn",
+      "name": "Aragorn",
+      "group": "fellowship",
+      "color": "#2c4a7c",
+      "description": "Strider, Dunadan, heir of Isildur"
+    },
+    {
+      "id": "legolas",
+      "name": "Legolas",
+      "group": "fellowship",
+      "color": "#3a7d44",
+      "description": "Prince of the Woodland Realm of Mirkwood"
+    },
+    {
+      "id": "gimli",
+      "name": "Gimli",
+      "group": "fellowship",
+      "color": "#8b4513",
+      "description": "Son of Gloin, dwarf of Erebor"
+    },
+    {
+      "id": "boromir",
+      "name": "Boromir",
+      "group": "fellowship",
+      "color": "#8b6914",
+      "description": "Son of Denethor, Captain-General of Gondor"
+    },
+    {
+      "id": "gollum",
+      "name": "Gollum",
+      "group": "other",
+      "color": "#bdbdbd",
+      "description": "Smeagol, corrupted by the Ring for five centuries"
+    },
+    {
+      "id": "treebeard",
+      "name": "Treebeard",
+      "group": "other",
+      "color": "#5d4037",
+      "description": "Fangorn, eldest of the Ents"
+    },
+    {
+      "id": "saruman",
+      "name": "Saruman",
+      "group": "evil",
+      "color": "#e0e0e0",
+      "description": "Curunir, head of the Istari, traitor"
+    },
+    {
+      "id": "arwen",
+      "name": "Arwen",
+      "group": "elves",
+      "color": "#9b59b6",
+      "description": "Undomiel, the Evenstar, daughter of Elrond"
+    },
+    {
+      "id": "elrond",
+      "name": "Elrond",
+      "group": "elves",
+      "color": "#5b2c8d",
+      "description": "Master of Rivendell, Half-elven"
+    },
+    {
+      "id": "galadriel",
+      "name": "Galadriel",
+      "group": "elves",
+      "color": "#e8d5a3",
+      "description": "Lady of Lothlorien, keeper of Nenya"
+    },
+    {
+      "id": "faramir",
+      "name": "Faramir",
+      "group": "gondor",
+      "color": "#1a5276",
+      "description": "Son of Denethor, Captain of the Rangers of Ithilien"
+    },
+    {
+      "id": "theoden",
+      "name": "Theoden",
+      "group": "rohan",
+      "color": "#cd7f32",
+      "description": "King of Rohan, the Lord of the Mark"
+    },
+    {
+      "id": "eowyn",
+      "name": "Eowyn",
+      "group": "rohan",
+      "color": "#c5a028",
+      "description": "Shield-maiden of Rohan, niece of Theoden"
+    },
+    {
+      "id": "eomer",
+      "name": "Eomer",
+      "group": "rohan",
+      "color": "#a0522d",
+      "description": "Third Marshal of the Riddermark, later King"
+    }
+  ],
+  "location_groups": [
+    {
+      "id": "eriador",
+      "order": 1,
+      "name": "Eriador",
+      "description": "The Shire, Bree, Weathertop, Rivendell and Grey Havens"
+    },
+    {
+      "id": "wilderness",
+      "order": 2,
+      "name": "Wilderness",
+      "description": "Moria, Lothlorien, the Great River and Amon Hen"
+    },
+    {
+      "id": "rohan-lands",
+      "order": 3,
+      "name": "Rohan",
+      "description": "Fangorn, Edoras, Helm's Deep and Isengard"
+    },
+    {
+      "id": "gondor-lands",
+      "order": 4,
+      "name": "Gondor",
+      "description": "Ithilien, Osgiliath, Minas Tirith and Pelennor Fields"
+    },
+    {
+      "id": "mordor-lands",
+      "order": 5,
+      "name": "Mordor & Approaches",
+      "description": "Emyn Muil, Dead Marshes, Cirith Ungol and Mount Doom"
+    }
+  ],
+  "locations": [
+    {
+      "id": "shire",
+      "name": "The Shire",
+      "group": "eriador",
+      "color": "#4caf50"
+    },
+    {
+      "id": "bree",
+      "name": "Bree",
+      "group": "eriador",
+      "color": "#8bc34a"
+    },
+    {
+      "id": "weathertop",
+      "name": "Weathertop",
+      "group": "eriador",
+      "color": "#827717"
+    },
+    {
+      "id": "rivendell",
+      "name": "Rivendell",
+      "group": "eriador",
+      "color": "#64b5f6"
+    },
+    {
+      "id": "grey-havens",
+      "name": "Grey Havens",
+      "group": "eriador",
+      "color": "#80cbc4"
+    },
+    {
+      "id": "moria",
+      "name": "Mines of Moria",
+      "group": "wilderness",
+      "color": "#455a64"
+    },
+    {
+      "id": "lothlorien",
+      "name": "Lothlorien",
+      "group": "wilderness",
+      "color": "#f9a825"
+    },
+    {
+      "id": "river-anduin",
+      "name": "Great River",
+      "group": "wilderness",
+      "color": "#0288d1"
+    },
+    {
+      "id": "amon-hen",
+      "name": "Amon Hen",
+      "group": "wilderness",
+      "color": "#6d4c41"
+    },
+    {
+      "id": "fangorn",
+      "name": "Fangorn Forest",
+      "group": "rohan-lands",
+      "color": "#33691e"
+    },
+    {
+      "id": "edoras",
+      "name": "Edoras",
+      "group": "rohan-lands",
+      "color": "#f57f17"
+    },
+    {
+      "id": "helms-deep",
+      "name": "Helm's Deep",
+      "group": "rohan-lands",
+      "color": "#78909c"
+    },
+    {
+      "id": "isengard",
+      "name": "Isengard",
+      "group": "rohan-lands",
+      "color": "#37474f"
+    },
+    {
+      "id": "ithilien",
+      "name": "Ithilien",
+      "group": "gondor-lands",
+      "color": "#558b2f"
+    },
+    {
+      "id": "osgiliath",
+      "name": "Osgiliath",
+      "group": "gondor-lands",
+      "color": "#795548"
+    },
+    {
+      "id": "minas-tirith",
+      "name": "Minas Tirith",
+      "group": "gondor-lands",
+      "color": "#90a4ae"
+    },
+    {
+      "id": "pelennor-fields",
+      "name": "Pelennor Fields",
+      "group": "gondor-lands",
+      "color": "#bf360c"
+    },
+    {
+      "id": "emyn-muil",
+      "name": "Emyn Muil",
+      "group": "mordor-lands",
+      "color": "#4e342e"
+    },
+    {
+      "id": "dead-marshes",
+      "name": "Dead Marshes",
+      "group": "mordor-lands",
+      "color": "#546e7a"
+    },
+    {
+      "id": "shelobs-lair",
+      "name": "Shelob's Lair",
+      "group": "mordor-lands",
+      "color": "#212121"
+    },
+    {
+      "id": "cirith-ungol",
+      "name": "Cirith Ungol",
+      "group": "mordor-lands",
+      "color": "#4a148c"
+    },
+    {
+      "id": "black-gate",
+      "name": "The Black Gate",
+      "group": "mordor-lands",
+      "color": "#b71c1c"
+    },
+    {
+      "id": "mount-doom",
+      "name": "Mount Doom",
+      "group": "mordor-lands",
+      "color": "#dd2c00"
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "name": "The Fellowship of the Ring",
+      "realDate": "3018-09-22"
+    },
+    {
+      "number": 2,
+      "name": "The Two Towers",
+      "realDate": "3019-03-01"
+    },
+    {
+      "number": 3,
+      "name": "The Return of the King",
+      "realDate": "3019-03-15"
+    }
+  ],
+  "issues": [
+    {
+      "number": 1,
+      "chapter": 1,
+      "realDate": "3018-09-22",
+      "name": "Bilbo's Farewell Party"
+    },
+    {
+      "number": 2,
+      "chapter": 1,
+      "realDate": "3018-09-23",
+      "name": "Frodo Inherits the Ring"
+    },
+    {
+      "number": 3,
+      "chapter": 1,
+      "realDate": "3018-10-06",
+      "name": "The Prancing Pony"
+    },
+    {
+      "number": 4,
+      "chapter": 1,
+      "realDate": "3018-10-11",
+      "name": "Attack at Weathertop"
+    },
+    {
+      "number": 5,
+      "chapter": 1,
+      "realDate": "3018-10-20",
+      "name": "Arrival at Rivendell"
+    },
+    {
+      "number": 6,
+      "chapter": 1,
+      "realDate": "3018-10-25",
+      "name": "The Council of Elrond"
+    },
+    {
+      "number": 7,
+      "chapter": 1,
+      "realDate": "3018-12-25",
+      "name": "The Fellowship Departs"
+    },
+    {
+      "number": 8,
+      "chapter": 1,
+      "realDate": "3019-01-13",
+      "name": "The Fellowship Enters Moria"
+    },
+    {
+      "number": 9,
+      "chapter": 1,
+      "realDate": "3019-01-15",
+      "name": "Bridge of Khazad-dum"
+    },
+    {
+      "number": 10,
+      "chapter": 1,
+      "realDate": "3019-01-17",
+      "name": "Arrival at Lothlorien"
+    },
+    {
+      "number": 11,
+      "chapter": 1,
+      "realDate": "3019-02-16",
+      "name": "Departure from Lothlorien"
+    },
+    {
+      "number": 12,
+      "chapter": 1,
+      "realDate": "3019-02-26",
+      "name": "The Breaking of the Fellowship"
+    },
+    {
+      "number": 13,
+      "chapter": 2,
+      "realDate": "3019-03-01",
+      "name": "Treebeard"
+    },
+    {
+      "number": 14,
+      "chapter": 2,
+      "realDate": "3019-03-02",
+      "name": "Gandalf the White"
+    },
+    {
+      "number": 15,
+      "chapter": 2,
+      "realDate": "3019-03-03",
+      "name": "The King of the Golden Hall"
+    },
+    {
+      "number": 16,
+      "chapter": 2,
+      "realDate": "3019-03-05",
+      "name": "Gollum"
+    },
+    {
+      "number": 17,
+      "chapter": 2,
+      "realDate": "3019-03-06",
+      "name": "The Entmoot"
+    },
+    {
+      "number": 18,
+      "chapter": 2,
+      "realDate": "3019-03-08",
+      "name": "The Dead Marshes"
+    },
+    {
+      "number": 19,
+      "chapter": 2,
+      "realDate": "3019-03-10",
+      "name": "The Forbidden Pool"
+    },
+    {
+      "number": 20,
+      "chapter": 2,
+      "realDate": "3019-03-14",
+      "name": "Isengard Destroyed"
+    },
+    {
+      "number": 21,
+      "chapter": 2,
+      "realDate": "3019-03-22",
+      "name": "Helm's Deep"
+    },
+    {
+      "number": 22,
+      "chapter": 2,
+      "realDate": "3019-03-23",
+      "name": "Flotsam and Jetsam"
+    },
+    {
+      "number": 23,
+      "chapter": 2,
+      "realDate": "3019-03-13",
+      "name": "Minas Tirith"
+    },
+    {
+      "number": 24,
+      "chapter": 2,
+      "realDate": "3019-03-14",
+      "name": "Of Herbs and Stewed Rabbit"
+    },
+    {
+      "number": 25,
+      "chapter": 2,
+      "realDate": "3019-03-15",
+      "name": "The Window on the West"
+    },
+    {
+      "number": 26,
+      "chapter": 2,
+      "realDate": "3019-03-20",
+      "name": "Shelob's Lair"
+    },
+    {
+      "number": 27,
+      "chapter": 3,
+      "realDate": "3019-03-15",
+      "name": "The Battle of Pelennor Fields"
+    },
+    {
+      "number": 28,
+      "chapter": 3,
+      "realDate": "3019-03-15",
+      "name": "Sam Rescues Frodo"
+    },
+    {
+      "number": 29,
+      "chapter": 3,
+      "realDate": "3019-03-25",
+      "name": "The Black Gate Opens"
+    },
+    {
+      "number": 30,
+      "chapter": 3,
+      "realDate": "3019-03-25",
+      "name": "Mount Doom"
+    },
+    {
+      "number": 31,
+      "chapter": 3,
+      "realDate": "3019-05-01",
+      "name": "The Coronation of Aragorn"
+    },
+    {
+      "number": 32,
+      "chapter": 3,
+      "realDate": "3019-09-22",
+      "name": "The Scouring of the Shire"
+    },
+    {
+      "number": 33,
+      "chapter": 3,
+      "realDate": "3021-09-29",
+      "name": "The Grey Havens"
+    }
+  ],
+  "nodes": [
+    {
+      "issue": 1,
+      "location": "shire",
+      "text": "Bilbo's 111th birthday party; he vanishes leaving the Ring to Frodo",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "enter"
+        },
+        {
+          "id": "sam",
+          "action": "enter"
+        },
+        {
+          "id": "merry",
+          "action": "enter"
+        },
+        {
+          "id": "pippin",
+          "action": "enter"
+        },
+        {
+          "id": "gandalf",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "issue": 2,
+      "location": "shire",
+      "text": "Gandalf reveals the Ring's true nature; Frodo must leave the Shire",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "gandalf",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 3,
+      "location": "bree",
+      "text": "The hobbits meet Strider at the Prancing Pony",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "issue": 4,
+      "location": "weathertop",
+      "text": "The Nazgul attack at Weathertop; Frodo is stabbed with a Morgul blade",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 5,
+      "location": "rivendell",
+      "text": "Arwen bears Frodo to Rivendell; Elrond heals him",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "gandalf",
+          "action": "stay"
+        },
+        {
+          "id": "arwen",
+          "action": "enter"
+        },
+        {
+          "id": "elrond",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "issue": 6,
+      "location": "rivendell",
+      "text": "The Council of Elrond; the Fellowship of the Ring is formed",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "gandalf",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "elrond",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "enter"
+        },
+        {
+          "id": "gimli",
+          "action": "enter"
+        },
+        {
+          "id": "boromir",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "issue": 7,
+      "location": "rivendell",
+      "text": "The Nine Walkers set out from Rivendell on a winter's night",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "gandalf",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "boromir",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 8,
+      "location": "moria",
+      "text": "The Fellowship stays the Mines of Moria through the Doors of Durin",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "gandalf",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "boromir",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 9,
+      "location": "moria",
+      "text": "Gandalf holds the Bridge of Khazad-dum against the Balrog and falls into shadow",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "boromir",
+          "action": "stay"
+        },
+        {
+          "id": "gandalf",
+          "action": "exit"
+        }
+      ]
+    },
+    {
+      "issue": 10,
+      "location": "lothlorien",
+      "text": "The Fellowship rests in Lothlorien; Galadriel shows Frodo her Mirror",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "boromir",
+          "action": "stay"
+        },
+        {
+          "id": "galadriel",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "issue": 11,
+      "location": "river-anduin",
+      "text": "The Fellowship travels south by boat; Gollum follows in the shadows",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "boromir",
+          "action": "stay"
+        },
+        {
+          "id": "gollum",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "issue": 12,
+      "location": "amon-hen",
+      "text": "Boromir tries to take the Ring; the Uruk-hai attack; Boromir is slain; the Fellowship breaks",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "boromir",
+          "action": "exit"
+        }
+      ]
+    },
+    {
+      "issue": 13,
+      "location": "fangorn",
+      "text": "Merry and Pippin escape the Uruk-hai into Fangorn and meet Treebeard",
+      "characters": [
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "treebeard",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 14,
+      "location": "fangorn",
+      "text": "Aragorn, Legolas and Gimli find Gandalf reborn as Gandalf the White",
+      "characters": [
+        {
+          "id": "gandalf",
+          "action": "enter"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 15,
+      "location": "edoras",
+      "text": "Gandalf frees King Theoden from Saruman; Theoden rides to war",
+      "characters": [
+        {
+          "id": "gandalf",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "theoden",
+          "action": "stay"
+        },
+        {
+          "id": "eowyn",
+          "action": "stay"
+        },
+        {
+          "id": "eomer",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 16,
+      "location": "emyn-muil",
+      "text": "Frodo and Sam are followed by Gollum; Frodo tames him as a guide to Mordor",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "gollum",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 17,
+      "location": "fangorn",
+      "text": "The Entmoot: the Ents decide to march on Isengard",
+      "characters": [
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "treebeard",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 18,
+      "location": "dead-marshes",
+      "text": "Frodo, Sam and Gollum cross the haunted Dead Marshes by night",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "gollum",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 19,
+      "location": "ithilien",
+      "text": "Faramir's rangers capture Frodo and Sam; Gollum taken at the Forbidden Pool",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "gollum",
+          "action": "stay"
+        },
+        {
+          "id": "faramir",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 20,
+      "location": "isengard",
+      "text": "The Ents flood and destroy Isengard; Saruman is trapped in Orthanc",
+      "characters": [
+        {
+          "id": "treebeard",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "saruman",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 21,
+      "location": "helms-deep",
+      "text": "The Battle of Helm's Deep; Theoden makes his stand against Saruman's army",
+      "characters": [
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "theoden",
+          "action": "stay"
+        },
+        {
+          "id": "eowyn",
+          "action": "stay"
+        },
+        {
+          "id": "eomer",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 22,
+      "location": "isengard",
+      "text": "Gandalf, Theoden and company arrive at Isengard; reunite with Merry and Pippin",
+      "characters": [
+        {
+          "id": "gandalf",
+          "action": "stay"
+        },
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "theoden",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 23,
+      "location": "minas-tirith",
+      "text": "Gandalf and Pippin ride hard for Minas Tirith; Pippin swears service to Denethor",
+      "characters": [
+        {
+          "id": "gandalf",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 24,
+      "location": "osgiliath",
+      "text": "Faramir leads a doomed assault on Osgiliath; Frodo nearly gives the Ring to a Nazgul",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "gollum",
+          "action": "stay"
+        },
+        {
+          "id": "faramir",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 25,
+      "location": "minas-tirith",
+      "text": "The siege of Minas Tirith; Faramir rides back gravely wounded",
+      "characters": [
+        {
+          "id": "gandalf",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "faramir",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 26,
+      "location": "shelobs-lair",
+      "text": "Gollum leads Frodo into Shelob's lair; Sam drives off the Great Spider",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "gollum",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 27,
+      "location": "pelennor-fields",
+      "text": "The Rohirrim charge at dawn; Theoden is slain; Eowyn and Merry kill the Witch-king",
+      "characters": [
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "gandalf",
+          "action": "stay"
+        },
+        {
+          "id": "theoden",
+          "action": "stay"
+        },
+        {
+          "id": "eowyn",
+          "action": "stay"
+        },
+        {
+          "id": "eomer",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 28,
+      "location": "cirith-ungol",
+      "text": "Sam rescues Frodo from the orc-tower of Cirith Ungol",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 29,
+      "location": "black-gate",
+      "text": "Aragorn leads the Army of the West to the Black Gate as a diversion for Frodo",
+      "characters": [
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "gandalf",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 30,
+      "location": "mount-doom",
+      "text": "At the Crack of Doom, Gollum seizes the Ring and falls in. Sauron is destroyed.",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "gollum",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 31,
+      "location": "minas-tirith",
+      "text": "Aragorn is crowned King Elessar and weds Arwen on Midsummer's Day",
+      "characters": [
+        {
+          "id": "aragorn",
+          "action": "stay"
+        },
+        {
+          "id": "legolas",
+          "action": "stay"
+        },
+        {
+          "id": "gimli",
+          "action": "stay"
+        },
+        {
+          "id": "gandalf",
+          "action": "stay"
+        },
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "arwen",
+          "action": "stay"
+        },
+        {
+          "id": "eomer",
+          "action": "stay"
+        },
+        {
+          "id": "faramir",
+          "action": "stay"
+        }
+      ]
+    },
+    {
+      "issue": 32,
+      "location": "shire",
+      "text": "The hobbits return to find the Shire occupied and drive out the ruffians",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "stay"
+        },
+        {
+          "id": "sam",
+          "action": "stay"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        },
+        {
+          "id": "saruman",
+          "action": "exit"
+        }
+      ]
+    },
+    {
+      "issue": 33,
+      "location": "grey-havens",
+      "text": "Frodo, Gandalf, Elrond and Galadriel sail into the Uttermost West. Sam returns alone.",
+      "characters": [
+        {
+          "id": "frodo",
+          "action": "exit"
+        },
+        {
+          "id": "gandalf",
+          "action": "exit"
+        },
+        {
+          "id": "elrond",
+          "action": "exit"
+        },
+        {
+          "id": "galadriel",
+          "action": "exit"
+        },
+        {
+          "id": "sam",
+          "action": "exit"
+        },
+        {
+          "id": "merry",
+          "action": "stay"
+        },
+        {
+          "id": "pippin",
+          "action": "stay"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "issue": 9,
+      "text": "Gandalf falls with the Balrog; reborn later as Gandalf the White"
+    },
+    {
+      "issue": 12,
+      "text": "Boromir dies defending Merry and Pippin. The Fellowship is broken."
+    },
+    {
+      "issue": 30,
+      "text": "The One Ring is destroyed. The Third Age ends. Sauron is defeated forever."
+    }
+  ]
+}

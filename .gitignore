@@ -1,0 +1,10 @@
+.env
+data/
+client/dist/
+client/node_modules/
+__pycache__/
+resources/oots_strips/
+*.pyc
+
+.claude/
+resources/oots_strips/

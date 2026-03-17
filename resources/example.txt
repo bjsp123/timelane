@@ -1,0 +1,11 @@
+1, alice enters, the park -- Alice is found in the park.
+2, alice stays, bob enters -- Bob joins Alice in the park.
+3, alice bob stay, fred enters -- Fred arrives in the park.
+4, alice, cafe -- Alice goes to get a donut.
+5, bob, library -- Bob goes to the library.
+5, fred, garage -- Fred goes to get his car fixed.
+6, alice fred bob exits, cafe -- Everyone eats more donuts and bob leaves
+7, alice fred, the park -- Alice and Fred return to the park.
+8, alice leaves -- Alice goes home.
+
+

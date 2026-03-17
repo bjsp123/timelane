@@ -1,0 +1,16 @@
+{
+  "name": "timelane-client",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --outfile=dist/bundle.js --sourcemap",
+    "watch": "esbuild src/main.ts --bundle --outfile=dist/bundle.js --sourcemap --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "@types/d3": "^7.4.0"
+  }
+}

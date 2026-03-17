@@ -1,0 +1,103 @@
+
+the application represents, edits and visualizes timelines that show the movement of characters from location to location in a story.
+the application can be used to view built-in timelines or to create new ones.
+Timelines are a series of story nodes; story nodes represent a particular event or stage in the story.
+Timelines can be laid out by issue number (the page or issue of the story event), realdate (teh actual date on which the story event was published) or storydate (the date within the world of the story).
+Characters are represented by colored trails that form a path from node to node.
+When characters are not in the story or their location is unknown, their trails do not appear.  Story nodes contain information about the 'entry' and 'exit' of characters in order to determine whether the character is present in the story.
+
+Application structure:
+
+The application consists of a data store, a server-side component, and a UI.
+A user may log in using Gmail identity, or be a guest user.
+Guest users can view standard built-in timelines but may not edit or create timelines
+Logged in users may edit or create their own timelines.
+
+
+The data model consists of the following entities:
+
+Timelines have the following values:
+-- Name (required)
+-- Description (optional)
+-- URL (optional, the URL of the actual story that this timeline refers to)
+
+Characters have the following values:
+-- Name (required)
+-- Description (optional)
+-- Color (optional)
+-- Character group (optional)
+-- Image URL (optional)
+
+Issues have the following values:
+-- Chapter (required)
+-- Real world date (required)
+-- Number (required)
+-- Name (optional)
+
+Locations have the following values:
+-- Name (required)
+-- Description (optional)
+-- Location group (optional)
+-- Size (optional, can be used to determine swimlane width)
+-- Color (optional)
+
+Chapters have the following values:
+-- Name (optional)
+-- Number (required)
+-- Real world date (required)
+
+Story nodes have the following values:
+--1 or more characters (optional)
+--Character actions (stay, enter, exit)
+--Issue number (required)
+--story date (optional)
+--offset (optional -- the offset within an issue for nodes that take place one after another in the same issue)
+--location (required)
+--text (required)
+--color (optional)
+
+Notes have the following values:
+--Issue number OR real world date OR story date (at least 1 required)
+--text (required)
+--real world end date OR story end date OR end issue number (optional)
+
+
+The overall UI should be like this:
+
+On the left, a navigation pane showing built-in timelines and user-created timelines
+To the right, a view which can be either an editor view OR a graphical visualization of a timelines
+At the top, a navigation bar with the application name and logo and login controls
+
+The editor view should work as follows:
+
+For each type of entity, a grid with in-place editing and validation is provided.
+Scroll bars are provided because some entities are very numerous.
+
+The visualization view should work as follows:
+
+Options presented to the user:
+-- fit view to window vs use scroll bars
+-- time axis horizontal vs vertical
+-- time axis based on story date, real date, or issue number
+-- width of character bands (16px default)
+-- radius of nodes (30px by default)
+-- zoom level in the time axis (one day or issue number 20px by default)
+-- zoom level in the location axis (swimlanes 60px wide by default)
+-- character tree, grouped by character groups, which the user can use to show or hide characters. Only locations that the selected characters visit need to be displayed.
+
+
+Showing nodes:
+-- nodes should be represented as rectangles with a wide border that is color coded based on all the characters present
+-- the center of the node should show the node text.
+-- the height of the node should be equal to that of the location swimlane that it's in
+-- nodes should show a large, wide card on mouse-over which sums up the node data
+
+Showing locations and characters:
+-- Locations should be represented by swimlanes
+-- Characters are represented by thick trails that move from swimlane to swimlane based on the character's locations
+-- There should be an extra swimlane for notes
+-- Character trails should be mostly straight, using short curved segments to change swimlanes when necessary
+-- If two character trails are in the same swimlane, they should be offset so that they appear immediately next to each other
+-- Characters who 'enter' or 'exit' at a given node should show a short fading-out trail to the left or right respectively.
+
+

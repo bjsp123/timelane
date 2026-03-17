@@ -1,0 +1,79 @@
+1, enter: order, dungeon of dorukan -- The Order are adventuring the Dungeon of Dorukan.
+43, order nale thog sabine hilgya, dungeon of dorukan -- The Order firs encounter the Linear Guild.
+57, present: order, enter:nale thog sabine hilgya, dungeon of dorukan -- The Linear Guild betray the Order.
+71, exit: nale thog sabine, dungeon of dorukan -- The Linear Guild are vanquished.
+73, durkon hilgya, elsewhere in the dungeon of dorukan -- Durkon and Hilgya have a moment to the themselves.
+85, order, exit: hilgya, dungeon of dorukan -- The Order is reunited.
+103, enter: xykon mitd redcloak, dungeon of dorukan -- Team Evil prepares to destroy the Order.
+115, exit: xykon mitd redcloak, dungeon of dorukan -- Team Evil lose for the first time.
+120, enter: nale thog sabine, town -- Linear Guild escape prison.
+120, order, dungeon of dorukan -- Dorukan's Gate is destroyed.
+120, enter: miko, exit: miko, azure city -- Miko is tasked with finding the destoyers of the gate.
+122, order, town -- The Order go up a level and do some shopping in town.
+142, order nale thog sabine, town -- The Order set off for the Wooden Forest, little knowing that the Linear Guild are still in town.
+160, order, wooden forest -- The Order have misadventures in the Bandit Camp.
+169, order, wooden forest -- The Order defeat the bandits.
+185, order, wooden forest -- The Order fight a black dragon.
+189, miko, wooden forest -- Miko pursues the Order into the Wooden Forest.
+190, enter: xykon mitd redcloak, xykon tower -- Team Evil arrive back at Xykon's Tower.
+200, order miko, wooden forest -- Miko meets the Order.
+243, order miko, wooden forest -- The Order and Miko escape from the inn.  Haley is traumatized and can't speak.
+252, nale sabine thog, cliffport -- The Linear Guild start to recruit new members.
+260, order miko, azure city -- The Order arrive in Azure City as prisoners.
+272, order miko, azure city -- Lord Shojo explains the plot.
+301, note: intermission
+316, order, enter: hinjo, azure city -- New Year's party in Azure City.
+323, order, sunken valley -- Visit to the Oracle.
+335, order, sunken valley -- The Order fail to learn much from the Oracle.
+340, order, cliffport -- The Order arrive in Cliffport.
+350, order nale sabine thog, cliffport -- The second battle between the Order and the new Linear Guild.
+366, roy durkon vaarsuvius haley belkar nale, cliffport -- Nale joins the Order in disguise.
+367, elan, cliffport -- Elan is in prison in Cliffport.
+368, xykon mitd miko redcloak, azure city watchtower -- Team Evil encounter Miko at the Azure City watchtower.
+375, miko, azure city -- Miko journeys back to Azure City.
+377, sabine nale order, azure city -- Sabine joins Nale and the Order in Azure City.
+386, sabine nale order, enter: thog, azure city -- Nale evilly toys with Haley and Thog unexpectedly arrives.
+389, elan, enter: scoundrel, cliffport -- Elan meets Scoundrel in cliffport.
+406, miko order, azure city -- Miko attacks Shojo.
+420, enter: tsukiko, azure city -- Tsukiko is introduced as Azure City prepares for war.
+423, order xykon redcloak mitd, azure city -- The Battle of Azure City begins.
+423, note: Battle of Azure City.
+443, roy, azure city -- Death of Roy.
+447, enter: o-chul, azure city -- O-Chul attempts to defend the throne room.
+458, exit: nale sabine thog, azure city -- The Linear Guild flee as Azure City falls.
+463, miko, azure city -- Destruction of Soun's Gate.
+464, exit: miko, azure city -- Miko dies.
+479, hinjo haley o-chul vaarsuvius  durkon, azure city -- The last boat leaves Azure City.
+480, haley belkar, azure city -- Haley and Belkar are left behind in the fallen city.
+484, hinjo vaarsuvius durkon elan o-chul, azure city fleet -- The Azure City survivors flee to sea.
+485, roy, heaven -- Roy appears in the Lawful Good afterlife.
+485, note: roy dead, ends: 665
+506, enter: therkla, azure city -- fleet -- We meet Therkla, Kubota's assassin.
+509, enter: quarr, azure city fleet -- We meet Qarr, a minor devil on Kubota's side.
+518, haley tsukiko, azure city -- Haley and Tsukiko batttle.
+538, haley belkar, azure city -- Haley and Belker escape Azure City with Celia.
+541, o-chul xykon mitd redcloak tsukiko, azure city -- Team Evil torture O-Chul.
+574, haley belkar, greysky city -- Haley, Belkar and Celia arrive in Greysky City with Roy's body.
+582, elan therkla quarr, azure city fleet -- Kubota's forces attack the good guys.
+593, elan therkla, azure city fleet -- Therkla dies protecting Elan.  I'm not crying, you're crying.
+599, vaarsuvius quarr, azure city fleet -- Vaarsuvius travels to a deserted island to plan, and Qarr follows.
+607, haley, greysky city -- Haley battles against her old comrades.
+623, vaarsuvius quarr, deserted island -- Vaarsuvius looks for an easy way out.
+632, vaarsuvius quarr evil_three, deserted island -- Vaarsuvius considers a pact with the Hells.
+637, qarr evil_three, hell -- Qarr and the Three watch from Hell as Vaarsuvius takes their revenge.
+643, vaarsuvius, azure city fleet -- Vaarsuvius checks in on the fleet.
+645, vaarsuvius, greysky city -- Vaarsuvius checks in on Haley.
+651, vaarsuvius, azure city -- Vaarsuvius confronts Team Evil.
+661, xykon vaarsuvius o-chul mitd, azure city -- Xykon defeats Vaarsuvius but loses his phylactery.  MITD rescuse the good guys.
+663, vaarsuvius o-chul, azure city fleet -- V and O-chul are teleported back to the fleet.
+665, order, azure city fleet -- Roy is returned to life and joins the rest of the Order.
+673, order, western continent -- The Order are taken the Western Continent.
+
+
+
+
+
+
+
+
+
